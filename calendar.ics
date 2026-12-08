@@ -4,7 +4,7 @@ PRODID:-//MyCalendar//EN
 X-WR-CALNAME:repos_calendar
 BEGIN:VEVENT
 UID:850be63329e2fd113505db0374f27e7a
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261208T140000
 DTEND;TZID=Europe/Amsterdam:20261208T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-08
@@ -122,7 +122,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:75d8b59c30007425d96a2a0e4b52ff08
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261209T140000
 DTEND;TZID=Europe/Amsterdam:20261209T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-09
@@ -204,7 +204,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:6063eccda8a7816383e0cae04a677f13
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261211T140000
 DTEND;TZID=Europe/Amsterdam:20261211T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-11
@@ -230,7 +230,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:ffe7a18260e0d2292a1660845f5aea3e
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261216T140000
 DTEND;TZID=Europe/Amsterdam:20261216T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-16
@@ -320,7 +320,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:d8bc4077210467e81b34e8e746ba70a7
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270105T140000
 DTEND;TZID=Europe/Amsterdam:20270105T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-05
@@ -331,22 +331,27 @@ DESCRIPTION:Security: TII 1 ⅞ 07/15/35  |  ISIN: US91282CNS60  |  Qty_Dir:
    |  Strat: INFL_IOTA_TII35_2  |  jp input: US91282CNT44 32.2m far=4w t1 r
  oll\nSecurity: NZGB 4 ½ 05/15/35 0535  |  ISIN: NZGOVDT535C1  |  Qty_Dir: 
  19\,100  |  Rate: 3.25  |  DlrAlias: BNP  |  Strat: MOD_BOND_REPL  |  jp i
- nput: NZGOVDT535C1 -19.1m far=4w t2 roll\nSecurity: BTPS 3.8 07/01/36 10Y 
-  |  ISIN: IT0005706285  |  Qty_Dir: -5\,500  |  Rate: 2.69  |  DlrAlias: J
- PM  |  Strat: INFL_IOTA_BTP37_2  |  jp input: IT0005706285 5.5m far=4w t2 
- roll\nSecurity: BTPS 2 02/15/37 CPI  |  ISIN: IT0005725160  |  Qty_Dir: 30
- \,397  |  Rate: 2.78  |  DlrAlias: JPM  |  Strat: INFL_IOTA_BTP37_2  |  jp
-  input: IT0005725160 -30.397m far=4w t2 roll\nSecurity: BTPS 4.1 04/30/46 
- 20Y  |  ISIN: IT0005631608  |  Qty_Dir: -15\,700  |  Rate: 2.70  |  DlrAli
- as: JPM  |  Strat: INFL_IOTA_BTP46_2  |  jp input: IT0005631608 15.7m far=
- 4w t2 roll\nSecurity: BTPS 2 ¼ 02/15/46 CPI  |  ISIN: IT0005706293  |  Qty
- _Dir: 12\,700  |  Rate: 2.78  |  DlrAlias: JPM  |  Strat: INFL_IOTA_BTP46_
- 2  |  jp input: IT0005706293 -12.7m far=4w t2 roll\nSecurity: BTPS 4.3 10/
- 01/54 30Y  |  ISIN: IT0005611741  |  Qty_Dir: -14\,900  |  Rate: 2.68  |  
- DlrAlias: JPM  |  Strat: INFL_IOTA_BTP56_2  |  jp input: IT0005611741 14.9
- m far=4w t2 roll\nSecurity: BTPS 2.55 05/15/56 CPI  |  ISIN: IT0005647273 
-  |  Qty_Dir: 11\,500  |  Rate: 2.76  |  DlrAlias: JPM  |  Strat: INFL_IOTA
- _BTP56_2  |  jp input: IT0005647273 -11.5m far=4w t2 roll
+ nput: NZGOVDT535C1 -19.1m far=4w t2 roll\nSecurity: SPGBEI 0.7 11/30/33   
+ |  ISIN: ES0000012C12  |  Qty_Dir: 12\,000  |  Rate: 2.71  |  DlrAlias: BA
+ RC  |  Strat: INFL_IOTA_SPGB33  |  jp input: ES0000012C12 -12.0m far=4w t2
+  roll\nSecurity: SPGB 3.55 10/31/33   |  ISIN: ES0000012L78  |  Qty_Dir: -
+ 14\,000  |  Rate: 2.58  |  DlrAlias: BARC  |  Strat: INFL_IOTA_SPGB33  |  
+ jp input: ES0000012L78 14.0m far=4w t2 roll\nSecurity: BTPS 3.8 07/01/36 1
+ 0Y  |  ISIN: IT0005706285  |  Qty_Dir: -5\,500  |  Rate: 2.69  |  DlrAlias
+ : JPM  |  Strat: INFL_IOTA_BTP37_2  |  jp input: IT0005706285 5.5m far=4w 
+ t2 roll\nSecurity: BTPS 2 02/15/37 CPI  |  ISIN: IT0005725160  |  Qty_Dir:
+  30\,397  |  Rate: 2.78  |  DlrAlias: JPM  |  Strat: INFL_IOTA_BTP37_2  | 
+  jp input: IT0005725160 -30.397m far=4w t2 roll\nSecurity: BTPS 4.1 04/30/
+ 46 20Y  |  ISIN: IT0005631608  |  Qty_Dir: -15\,700  |  Rate: 2.70  |  Dlr
+ Alias: JPM  |  Strat: INFL_IOTA_BTP46_2  |  jp input: IT0005631608 15.7m f
+ ar=4w t2 roll\nSecurity: BTPS 2 ¼ 02/15/46 CPI  |  ISIN: IT0005706293  |  
+ Qty_Dir: 12\,700  |  Rate: 2.78  |  DlrAlias: JPM  |  Strat: INFL_IOTA_BTP
+ 46_2  |  jp input: IT0005706293 -12.7m far=4w t2 roll\nSecurity: BTPS 4.3 
+ 10/01/54 30Y  |  ISIN: IT0005611741  |  Qty_Dir: -14\,900  |  Rate: 2.68  
+ |  DlrAlias: JPM  |  Strat: INFL_IOTA_BTP56_2  |  jp input: IT0005611741 1
+ 4.9m far=4w t2 roll\nSecurity: BTPS 2.55 05/15/56 CPI  |  ISIN: IT00056472
+ 73  |  Qty_Dir: 11\,500  |  Rate: 2.76  |  DlrAlias: JPM  |  Strat: INFL_I
+ OTA_BTP56_2  |  jp input: IT0005647273 -11.5m far=4w t2 roll
 X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
  ">   <thead>     <tr style="text-align: r
  ight;">       <th>Security</th
@@ -376,52 +381,67 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
  _BO
  ND_REPL</td>       <td>NZGOVDT535C1 -19.1m far=4w t2 roll</td>     <
  /tr>  
-    <tr>       <td>BTPS 3.8 07/01/36 10Y</td>       <td>2027-01-07
- </td>    
-    <td>IT0005706285</td>       <td>-5,500</td>       <td>JPM</
- td>       <t
- d>2.69</td>       <td>INFL_IOTA_BTP37_2</td>       <td>IT00
- 05706285 5.5m f
- ar=4w t2 roll</td>     </tr>     <tr>       <td>BTPS 2 0
- 2/15/37 CPI</td>  
-      <td>2027-01-07</td>       <td>IT0005725160</td> 
-       <td>30,397</td>
-        <td>JPM</td>       <td>2.78</td>       <td>
- INFL_IOTA_BTP37_2</td>  
-      <td>IT0005725160 -30.397m far=4w t2 roll</
- td>     </tr>     <tr>     
-   <td>BTPS 4.1 04/30/46 20Y</td>       <td>2
- 027-01-07</td>       <td>IT000
- 5631608</td>       <td>-15,700</td>      
-  <td>JPM</td>       <td>2.70</td>
-        <td>INFL_IOTA_BTP46_2</td>     
-   <td>IT0005631608 15.7m far=4w t2 r
- oll</td>     </tr>     <tr>       <
- td>BTPS 2 ¼ 02/15/46 CPI</td>       <td
- >2027-01-07</td>       <td>IT000
- 5706293</td>       <td>12,700</td>       <
- td>JPM</td>       <td>2.78</t
- d>       <td>INFL_IOTA_BTP46_2</td>       <td
- >IT0005706293 -12.7m far=4
- w t2 roll</td>     </tr>     <tr>       <td>BTPS
-  4.3 10/01/54 30Y</td> 
-       <td>2027-01-07</td>       <td>IT0005611741</t
- d>       <td>-14,900
- </td>       <td>JPM</td>       <td>2.68</td>       <td
- >INFL_IOTA_BTP56_
- 2</td>       <td>IT0005611741 14.9m far=4w t2 roll</td>  
-    </tr>     <
- tr>       <td>BTPS 2.55 05/15/56 CPI</td>       <td>2027-01-
- 07</td>    
-    <td>IT0005647273</td>       <td>11,500</td>       <td>JPM</t
- d>      
-  <td>2.76</td>       <td>INFL_IOTA_BTP56_2</td>       <td>IT000564
- 7273 
- -11.5m far=4w t2 roll</td>     </tr>   </tbody> </table></body></html>
+    <tr>       <td>SPGBEI 0.7 11/30/33</td>       <td>2027-01-07</
+ td>      
+  <td>ES0000012C12</td>       <td>12,000</td>       <td>BARC</t
+ d>       <td
+ >2.71</td>       <td>INFL_IOTA_SPGB33</td>       <td>ES0000
+ 012C12 -12.0m f
+ ar=4w t2 roll</td>     </tr>     <tr>       <td>SPGB 3.5
+ 5 10/31/33</td>   
+     <td>2027-01-07</td>       <td>ES0000012L78</td>  
+      <td>-14,000</td>
+        <td>BARC</td>       <td>2.58</td>       <td
+ >INFL_IOTA_SPGB33</td>  
+      <td>ES0000012L78 14.0m far=4w t2 roll</td>
+      </tr>     <tr>       <
+ td>BTPS 3.8 07/01/36 10Y</td>       <td>2027
+ -01-07</td>       <td>IT000570
+ 6285</td>       <td>-5,500</td>       <td
+ >JPM</td>       <td>2.69</td>    
+    <td>INFL_IOTA_BTP37_2</td>       <t
+ d>IT0005706285 5.5m far=4w t2 roll</
+ td>     </tr>     <tr>       <td>BT
+ PS 2 02/15/37 CPI</td>       <td>2027-0
+ 1-07</td>       <td>IT0005725160
+ </td>       <td>30,397</td>       <td>JPM<
+ /td>       <td>2.78</td>     
+   <td>INFL_IOTA_BTP37_2</td>       <td>IT0005
+ 725160 -30.397m far=4w t2 
+ roll</td>     </tr>     <tr>       <td>BTPS 4.1 
+ 04/30/46 20Y</td>      
+  <td>2027-01-07</td>       <td>IT0005631608</td>   
+     <td>-15,700</td>
+        <td>JPM</td>       <td>2.70</td>       <td>INFL
+ _IOTA_BTP46_2</td
+ >       <td>IT0005631608 15.7m far=4w t2 roll</td>     </
+ tr>     <tr>  
+      <td>BTPS 2 ¼ 02/15/46 CPI</td>       <td>2027-01-07</td
+ >       <td
+ >IT0005706293</td>       <td>12,700</td>       <td>JPM</td>    
+    <td>2
+ .78</td>       <td>INFL_IOTA_BTP46_2</td>       <td>IT0005706293 -
+ 12.7m
+  far=4w t2 roll</td>     </tr>     <tr>       <td>BTPS 4.3 10/01/54 3
+ 0Y
+ </td>       <td>2027-01-07</td>       <td>IT0005611741</td>       <td>-1
+
+  4,900</td>       <td>JPM</td>       <td>2.68</td>       <td>INFL_IOTA_BTP
+ 5
+ 6_2</td>       <td>IT0005611741 14.9m far=4w t2 roll</td>     </tr>   
+   <t
+ r>       <td>BTPS 2.55 05/15/56 CPI</td>       <td>2027-01-07</td> 
+       <
+ td>IT0005647273</td>       <td>11,500</td>       <td>JPM</td>   
+     <td>2.
+ 76</td>       <td>INFL_IOTA_BTP56_2</td>       <td>IT00056472
+ 73 -11.5m far
+ =4w t2 roll</td>     </tr>   </tbody> </table></body></htm
+ l>
 END:VEVENT
 BEGIN:VEVENT
 UID:5b74a761cc8e53a6b950311d79d76569
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270112T140000
 DTEND;TZID=Europe/Amsterdam:20270112T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-12
@@ -457,7 +477,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:94ce01ecf70e01268f788b12b69d75d4
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261207T100000
 DTEND;TZID=Europe/Amsterdam:20261207T110000
 SUMMARY:FX to TRADE 2026-12-09
@@ -473,7 +493,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:38575f82807dbc777a7de90c21d91dcd
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261224T100000
 DTEND;TZID=Europe/Amsterdam:20261224T110000
 SUMMARY:FX to TRADE 2026-12-28
@@ -491,8 +511,24 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
   </tbody> </table></body></html>
 END:VEVENT
 BEGIN:VEVENT
+UID:d8f282be85c550a6b694ea3a3bccc594
+DTSTAMP:20261208T075537
+DTSTART;TZID=Europe/Amsterdam:20270305T100000
+DTEND;TZID=Europe/Amsterdam:20270305T110000
+SUMMARY:FX to TRADE 2027-03-09
+DESCRIPTION:Ticker: EURMXN - 030927  |  Position: -599932.927499
+X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
+ ">   <thead>     <tr style="text-align: r
+ ight;">       <th>Ticker</th> 
+       <th>Position</th>     </tr>   </thead>
+    <tbody>     <tr>       <
+ td>EURMXN - 030927</td>       <td>-599932.92749
+ 9</td>     </tr>   </tbo
+ dy> </table></body></html>
+END:VEVENT
+BEGIN:VEVENT
 UID:99b8f71a754f12db0c3d156bec23f3f7
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20261216T100000
 DTEND;TZID=Europe/Amsterdam:20261216T110000
 SUMMARY:SWAPTIONS EXPIRING 2026-12-16 (4)
@@ -542,7 +578,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:97bc3ca2f88be77310c32ff3cdab359e
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270121T100000
 DTEND;TZID=Europe/Amsterdam:20270121T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-21 (2)
@@ -576,7 +612,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:bc48f9a0e146c95f362cc0edec233d53
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270129T100000
 DTEND;TZID=Europe/Amsterdam:20270129T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-29 (1)
@@ -602,7 +638,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:c5626eab9ba9f3a1db21cd256701606d
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270224T100000
 DTEND;TZID=Europe/Amsterdam:20270224T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-24 (2)
@@ -636,7 +672,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:fd50d7f2d7e0866734bae282b7616d61
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270226T100000
 DTEND;TZID=Europe/Amsterdam:20270226T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-26 (2)
@@ -670,7 +706,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:468f767abd9148a5fb30bc4e7a347819
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20270513T100000
 DTEND;TZID=Europe/Amsterdam:20270513T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-05-13 (1)
@@ -696,7 +732,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:3e2ce896ae2bf685cf9ef0088323dc6f
-DTSTAMP:20261207T063116
+DTSTAMP:20261208T075537
 DTSTART;TZID=Europe/Amsterdam:20271021T100000
 DTEND;TZID=Europe/Amsterdam:20271021T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-10-21 (2)
