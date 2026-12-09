@@ -4,7 +4,7 @@ PRODID:-//MyCalendar//EN
 X-WR-CALNAME:repos_calendar
 BEGIN:VEVENT
 UID:75d8b59c30007425d96a2a0e4b52ff08
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261209T140000
 DTEND;TZID=Europe/Amsterdam:20261209T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-09
@@ -59,7 +59,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:6063eccda8a7816383e0cae04a677f13
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261211T140000
 DTEND;TZID=Europe/Amsterdam:20261211T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-11
@@ -85,7 +85,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:ffe7a18260e0d2292a1660845f5aea3e
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261216T140000
 DTEND;TZID=Europe/Amsterdam:20261216T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-16
@@ -175,7 +175,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:50828d3ce95337f92b11364d5879b80f
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261222T140000
 DTEND;TZID=Europe/Amsterdam:20261222T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-22
@@ -209,7 +209,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:d8bc4077210467e81b34e8e746ba70a7
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270105T140000
 DTEND;TZID=Europe/Amsterdam:20270105T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-05
@@ -348,8 +348,63 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
  ></html>
 END:VEVENT
 BEGIN:VEVENT
+UID:2195d370055f0a1fdc0f14b3462b2fd4
+DTSTAMP:20261209T134351
+DTSTART;TZID=Europe/Amsterdam:20270106T140000
+DTEND;TZID=Europe/Amsterdam:20270106T150000
+SUMMARY:REPOS TO ROLL FOR 2027-01-06
+DESCRIPTION:Security: UKT 3 ¾ 07/22/52   |  ISIN: GB00B6RNH572  |  Qty_Dir:
+  10\,700  |  Rate: 4.45  |  DlrAlias: JPM  |  Strat: INFL_IOTA_UKTI51_2  |
+   jp input: GB00B6RNH572 -10.7m far=4w t1 roll\nSecurity: UKTI 0 ⅛ 03/22/5
+ 1 3MO  |  ISIN: GB00BNNGP882  |  Qty_Dir: -6\,300  |  Rate: 4.32  |  DlrAl
+ ias: JPM  |  Strat: INFL_IOTA_UKTI51_2  |  jp input: GB00BNNGP882 6.3m far
+ =4w t1 roll\nSecurity: UKT 4 01/22/60   |  ISIN: GB00B54QLM75  |  Qty_Dir:
+  10\,300  |  Rate: 4.45  |  DlrAlias: JPM  |  Strat: INFL_IOTA_UKTI58_2  |
+   jp input: GB00B54QLM75 -10.3m far=4w t1 roll\nSecurity: UKTI 0 ⅛ 03/22/5
+ 8 3MO  |  ISIN: GB00BP9DLZ64  |  Qty_Dir: -5\,200  |  Rate: 4.32  |  DlrAl
+ ias: JPM  |  Strat: INFL_IOTA_UKTI58_2  |  jp input: GB00BP9DLZ64 5.2m far
+ =4w t1 roll
+X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
+ ">   <thead>     <tr style="text-align: r
+ ight;">       <th>Security</th
+ >       <th>End</th>       <th>ISIN</th>    
+    <th>Qty_Dir</th>       <
+ th>DlrAlias</th>       <th>Rate</th>       <th>
+ Strat</th>       <th>jp 
+ input</th>     </tr>   </thead>   <tbody>     <tr>
+        <td>UKT 3 ¾ 07
+ /22/52</td>       <td>2027-01-07</td>       <td>GB00B
+ 6RNH572</td>      
+  <td>10,700</td>       <td>JPM</td>       <td>4.45</td> 
+       <td>INFL_
+ IOTA_UKTI51_2</td>       <td>GB00B6RNH572 -10.7m far=4w t1 
+ roll</td>   
+   </tr>     <tr>       <td>UKTI 0 ⅛ 03/22/51 3MO</td>       <t
+ d>2027-01
+ -07</td>       <td>GB00BNNGP882</td>       <td>-6,300</td>       
+ <td>JP
+ M</td>       <td>4.32</td>       <td>INFL_IOTA_UKTI51_2</td>       <
+ td>
+ GB00BNNGP882 6.3m far=4w t1 roll</td>     </tr>     <tr>       <td>UKT 
+ 
+ 4 01/22/60</td>       <td>2027-01-07</td>       <td>GB00B54QLM75</td>     
+ 
+   <td>10,300</td>       <td>JPM</td>       <td>4.45</td>       <td>INFL
+ _IO
+ TA_UKTI58_2</td>       <td>GB00B54QLM75 -10.3m far=4w t1 roll</td>  
+    </t
+ r>     <tr>       <td>UKTI 0 ⅛ 03/22/58 3MO</td>       <td>2027-0
+ 1-07</td>
+        <td>GB00BP9DLZ64</td>       <td>-5,200</td>       <td>J
+ PM</td>     
+   <td>4.32</td>       <td>INFL_IOTA_UKTI58_2</td>       <td
+ >GB00BP9DLZ64 5
+ .2m far=4w t1 roll</td>     </tr>   </tbody> </table></b
+ ody></html>
+END:VEVENT
+BEGIN:VEVENT
 UID:5b74a761cc8e53a6b950311d79d76569
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270112T140000
 DTEND;TZID=Europe/Amsterdam:20270112T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-12
@@ -477,7 +532,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:38575f82807dbc777a7de90c21d91dcd
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261224T100000
 DTEND;TZID=Europe/Amsterdam:20261224T110000
 SUMMARY:FX to TRADE 2026-12-28
@@ -496,7 +551,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f282be85c550a6b694ea3a3bccc594
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270305T100000
 DTEND;TZID=Europe/Amsterdam:20270305T110000
 SUMMARY:FX to TRADE 2027-03-09
@@ -512,7 +567,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:99b8f71a754f12db0c3d156bec23f3f7
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20261216T100000
 DTEND;TZID=Europe/Amsterdam:20261216T110000
 SUMMARY:SWAPTIONS EXPIRING 2026-12-16 (4)
@@ -562,7 +617,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:97bc3ca2f88be77310c32ff3cdab359e
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270121T100000
 DTEND;TZID=Europe/Amsterdam:20270121T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-21 (2)
@@ -596,7 +651,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:bc48f9a0e146c95f362cc0edec233d53
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270129T100000
 DTEND;TZID=Europe/Amsterdam:20270129T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-29 (1)
@@ -622,7 +677,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:c5626eab9ba9f3a1db21cd256701606d
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270224T100000
 DTEND;TZID=Europe/Amsterdam:20270224T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-24 (2)
@@ -656,7 +711,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:fd50d7f2d7e0866734bae282b7616d61
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270226T100000
 DTEND;TZID=Europe/Amsterdam:20270226T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-26 (2)
@@ -690,7 +745,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:468f767abd9148a5fb30bc4e7a347819
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20270513T100000
 DTEND;TZID=Europe/Amsterdam:20270513T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-05-13 (1)
@@ -716,7 +771,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:3e2ce896ae2bf685cf9ef0088323dc6f
-DTSTAMP:20261209T124528
+DTSTAMP:20261209T134351
 DTSTART;TZID=Europe/Amsterdam:20271021T100000
 DTEND;TZID=Europe/Amsterdam:20271021T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-10-21 (2)
