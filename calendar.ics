@@ -3,98 +3,8 @@ VERSION:2.0
 PRODID:-//MyCalendar//EN
 X-WR-CALNAME:repos_calendar
 BEGIN:VEVENT
-UID:ffe7a18260e0d2292a1660845f5aea3e
-DTSTAMP:20261216T063046
-DTSTART;TZID=Europe/Amsterdam:20261216T140000
-DTEND;TZID=Europe/Amsterdam:20261216T150000
-SUMMARY:REPOS TO ROLL FOR 2026-12-16
-DESCRIPTION:Security: BGB 3 06/22/34 73  |  ISIN: BE0000333428  |  Qty_Dir:
-  -5\,500  |  Rate: 2.48  |  DlrAlias: JPM  |  Strat: GRV_GR31  |  jp input
- : BE0000333428 5.5m far=4w t2 roll\nSecurity: BTPS 2.7 03/01/47 31Y  |  IS
- IN: IT0005162828  |  Qty_Dir: -21\,500  |  Rate: 2.50  |  DlrAlias: JPM  |
-   Strat: GRV_IT  |  jp input: IT0005162828 21.5m far=4w t2 roll\nSecurity:
-  BTPS 3.85 07/01/34 10Y  |  ISIN: IT0005584856  |  Qty_Dir: -13\,500  |  R
- ate: 2.50  |  DlrAlias: JPM  |  Strat: GRV_IT  |  jp input: IT0005584856 1
- 3.5m far=4w t2 roll\nSecurity: BTPS 3.65 08/01/35 10Y  |  ISIN: IT00056315
- 90  |  Qty_Dir: -33\,000  |  Rate: 2.51  |  DlrAlias: JPM  |  Strat: GRV_I
- T  |  jp input: IT0005631590 33.0m far=4w t2 roll\nSecurity: BTPS 2.7 10/0
- 1/30 5Y  |  ISIN: IT0005654642  |  Qty_Dir: 22\,000  |  Rate: 2.66  |  Dlr
- Alias: JPM  |  Strat: GRV_IT  |  jp input: IT0005654642 -22.0m far=4w t2 r
- oll\nSecurity: BTPS 3.95 10/01/41 15Y  |  ISIN: IT0005694630  |  Qty_Dir: 
- 46\,000  |  Rate: 2.66  |  DlrAlias: JPM  |  Strat: GRV_IT  |  jp input: I
- T0005694630 -46.0m far=4w t2 roll\nSecurity: NETHER 3 ¾ 01/15/42   |  ISIN
- : NL0009446418  |  Qty_Dir: 20\,000  |  Rate: 2.60  |  DlrAlias: JPM  |  S
- trat: GRV_NL  |  jp input: NL0009446418 -20.0m far=4w t2 roll\nSecurity: N
- ETHER 2 ½ 07/15/34   |  ISIN: NL0015001XZ6  |  Qty_Dir: -39\,500  |  Rate:
-  2.50  |  DlrAlias: JPM  |  Strat: GRV_NL  |  jp input: NL0015001XZ6 39.5m
-  far=4w t2 roll
-X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
- ">   <thead>     <tr style="text-align: r
- ight;">       <th>Security</th
- >       <th>End</th>       <th>ISIN</th>    
-    <th>Qty_Dir</th>       <
- th>DlrAlias</th>       <th>Rate</th>       <th>
- Strat</th>       <th>jp 
- input</th>     </tr>   </thead>   <tbody>     <tr>
-        <td>BGB 3 06/2
- 2/34 73</td>       <td>2026-12-18</td>       <td>BE00
- 00333428</td>     
-   <td>-5,500</td>       <td>JPM</td>       <td>2.48</td>
-        <td>GRV_
- GR31</td>       <td>BE0000333428 5.5m far=4w t2 roll</td>  
-    </tr>    
-  <tr>       <td>BTPS 2.7 03/01/47 31Y</td>       <td>2026-12-1
- 8</td>   
-     <td>IT0005162828</td>       <td>-21,500</td>       <td>JPM</t
- d>    
-    <td>2.50</td>       <td>GRV_IT</td>       <td>IT0005162828 21.5m 
- far
- =4w t2 roll</td>     </tr>     <tr>       <td>BTPS 3.85 07/01/34 10Y</t
- 
- d>       <td>2026-12-18</td>       <td>IT0005584856</td>       <td>-13,500
- 
- </td>       <td>JPM</td>       <td>2.50</td>       <td>GRV_IT</td>     
-   <
- td>IT0005584856 13.5m far=4w t2 roll</td>     </tr>     <tr>       <
- td>BTP
- S 3.65 08/01/35 10Y</td>       <td>2026-12-18</td>       <td>IT00
- 05631590<
- /td>       <td>-33,000</td>       <td>JPM</td>       <td>2.51<
- /td>       <
- td>GRV_IT</td>       <td>IT0005631590 33.0m far=4w t2 roll<
- /td>     </tr> 
-     <tr>       <td>BTPS 2.7 10/01/30 5Y</td>       <td>2
- 026-12-18</td>    
-    <td>IT0005654642</td>       <td>22,000</td>       
- <td>JPM</td>       <t
- d>2.66</td>       <td>GRV_IT</td>       <td>IT0005
- 654642 -22.0m far=4w t2 
- roll</td>     </tr>     <tr>       <td>BTPS 3.9
- 5 10/01/41 15Y</td>       <
- td>2026-12-18</td>       <td>IT0005694630</t
- d>       <td>46,000</td>      
-  <td>JPM</td>       <td>2.66</td>       <
- td>GRV_IT</td>       <td>IT000569
- 4630 -46.0m far=4w t2 roll</td>     </
- tr>     <tr>       <td>NETHER 3 ¾ 01
- /15/42</td>       <td>2026-12-18</t
- d>       <td>NL0009446418</td>       <t
- d>20,000</td>       <td>JPM</td>
-        <td>2.60</td>       <td>GRV_NL</td>
-        <td>NL0009446418 -20.0
- m far=4w t2 roll</td>     </tr>     <tr>     
-   <td>NETHER 2 ½ 07/15/34<
- /td>       <td>2026-12-18</td>       <td>NL00150
- 01XZ6</td>       <td>-3
- 9,500</td>       <td>JPM</td>       <td>2.50</td>  
-      <td>GRV_NL</td>
-        <td>NL0015001XZ6 39.5m far=4w t2 roll</td>     
- </tr>   </tbody> 
- </table></body></html>
-END:VEVENT
-BEGIN:VEVENT
 UID:50828d3ce95337f92b11364d5879b80f
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20261222T140000
 DTEND;TZID=Europe/Amsterdam:20261222T150000
 SUMMARY:REPOS TO ROLL FOR 2026-12-22
@@ -128,7 +38,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:d8bc4077210467e81b34e8e746ba70a7
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270105T140000
 DTEND;TZID=Europe/Amsterdam:20270105T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-05
@@ -277,7 +187,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:2195d370055f0a1fdc0f14b3462b2fd4
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270106T140000
 DTEND;TZID=Europe/Amsterdam:20270106T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-06
@@ -332,7 +242,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:5b74a761cc8e53a6b950311d79d76569
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270112T140000
 DTEND;TZID=Europe/Amsterdam:20270112T150000
 SUMMARY:REPOS TO ROLL FOR 2027-01-12
@@ -459,8 +369,98 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
  </table></body></html>
 END:VEVENT
 BEGIN:VEVENT
+UID:8438c7b055e55cdecd0374141254ba57
+DTSTAMP:20261217T063023
+DTSTART;TZID=Europe/Amsterdam:20270113T140000
+DTEND;TZID=Europe/Amsterdam:20270113T150000
+SUMMARY:REPOS TO ROLL FOR 2027-01-13
+DESCRIPTION:Security: BGB 3 06/22/34 73  |  ISIN: BE0000333428  |  Qty_Dir:
+  -5\,500  |  Rate: 2.82  |  DlrAlias: JPM  |  Strat: GRV_GR31  |  jp input
+ : BE0000333428 5.5m far=4w t2 roll\nSecurity: BTPS 2.7 03/01/47 31Y  |  IS
+ IN: IT0005162828  |  Qty_Dir: -21\,500  |  Rate: 2.90  |  DlrAlias: JPM  |
+   Strat: GRV_IT  |  jp input: IT0005162828 21.5m far=4w t2 roll\nSecurity:
+  BTPS 3.85 07/01/34 10Y  |  ISIN: IT0005584856  |  Qty_Dir: -13\,500  |  R
+ ate: 2.91  |  DlrAlias: JPM  |  Strat: GRV_IT  |  jp input: IT0005584856 1
+ 3.5m far=4w t2 roll\nSecurity: BTPS 3.65 08/01/35 10Y  |  ISIN: IT00056315
+ 90  |  Qty_Dir: -33\,000  |  Rate: 2.95  |  DlrAlias: JPM  |  Strat: GRV_I
+ T  |  jp input: IT0005631590 33.0m far=4w t2 roll\nSecurity: BTPS 2.7 10/0
+ 1/30 5Y  |  ISIN: IT0005654642  |  Qty_Dir: 22\,000  |  Rate: 3.04  |  Dlr
+ Alias: JPM  |  Strat: GRV_IT  |  jp input: IT0005654642 -22.0m far=4w t2 r
+ oll\nSecurity: BTPS 3.95 10/01/41 15Y  |  ISIN: IT0005694630  |  Qty_Dir: 
+ 46\,000  |  Rate: 3.04  |  DlrAlias: JPM  |  Strat: GRV_IT  |  jp input: I
+ T0005694630 -46.0m far=4w t2 roll\nSecurity: NETHER 3 ¾ 01/15/42   |  ISIN
+ : NL0009446418  |  Qty_Dir: 20\,000  |  Rate: 2.98  |  DlrAlias: JPM  |  S
+ trat: GRV_NL  |  jp input: NL0009446418 -20.0m far=4w t2 roll\nSecurity: N
+ ETHER 2 ½ 07/15/34   |  ISIN: NL0015001XZ6  |  Qty_Dir: -39\,500  |  Rate:
+  2.84  |  DlrAlias: JPM  |  Strat: GRV_NL  |  jp input: NL0015001XZ6 39.5m
+  far=4w t2 roll
+X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
+ ">   <thead>     <tr style="text-align: r
+ ight;">       <th>Security</th
+ >       <th>End</th>       <th>ISIN</th>    
+    <th>Qty_Dir</th>       <
+ th>DlrAlias</th>       <th>Rate</th>       <th>
+ Strat</th>       <th>jp 
+ input</th>     </tr>   </thead>   <tbody>     <tr>
+        <td>BGB 3 06/2
+ 2/34 73</td>       <td>2027-01-15</td>       <td>BE00
+ 00333428</td>     
+   <td>-5,500</td>       <td>JPM</td>       <td>2.82</td>
+        <td>GRV_
+ GR31</td>       <td>BE0000333428 5.5m far=4w t2 roll</td>  
+    </tr>    
+  <tr>       <td>BTPS 2.7 03/01/47 31Y</td>       <td>2027-01-1
+ 5</td>   
+     <td>IT0005162828</td>       <td>-21,500</td>       <td>JPM</t
+ d>    
+    <td>2.90</td>       <td>GRV_IT</td>       <td>IT0005162828 21.5m 
+ far
+ =4w t2 roll</td>     </tr>     <tr>       <td>BTPS 3.85 07/01/34 10Y</t
+ 
+ d>       <td>2027-01-15</td>       <td>IT0005584856</td>       <td>-13,500
+ 
+ </td>       <td>JPM</td>       <td>2.91</td>       <td>GRV_IT</td>     
+   <
+ td>IT0005584856 13.5m far=4w t2 roll</td>     </tr>     <tr>       <
+ td>BTP
+ S 3.65 08/01/35 10Y</td>       <td>2027-01-15</td>       <td>IT00
+ 05631590<
+ /td>       <td>-33,000</td>       <td>JPM</td>       <td>2.95<
+ /td>       <
+ td>GRV_IT</td>       <td>IT0005631590 33.0m far=4w t2 roll<
+ /td>     </tr> 
+     <tr>       <td>BTPS 2.7 10/01/30 5Y</td>       <td>2
+ 027-01-15</td>    
+    <td>IT0005654642</td>       <td>22,000</td>       
+ <td>JPM</td>       <t
+ d>3.04</td>       <td>GRV_IT</td>       <td>IT0005
+ 654642 -22.0m far=4w t2 
+ roll</td>     </tr>     <tr>       <td>BTPS 3.9
+ 5 10/01/41 15Y</td>       <
+ td>2027-01-15</td>       <td>IT0005694630</t
+ d>       <td>46,000</td>      
+  <td>JPM</td>       <td>3.04</td>       <
+ td>GRV_IT</td>       <td>IT000569
+ 4630 -46.0m far=4w t2 roll</td>     </
+ tr>     <tr>       <td>NETHER 3 ¾ 01
+ /15/42</td>       <td>2027-01-15</t
+ d>       <td>NL0009446418</td>       <t
+ d>20,000</td>       <td>JPM</td>
+        <td>2.98</td>       <td>GRV_NL</td>
+        <td>NL0009446418 -20.0
+ m far=4w t2 roll</td>     </tr>     <tr>     
+   <td>NETHER 2 ½ 07/15/34<
+ /td>       <td>2027-01-15</td>       <td>NL00150
+ 01XZ6</td>       <td>-3
+ 9,500</td>       <td>JPM</td>       <td>2.84</td>  
+      <td>GRV_NL</td>
+        <td>NL0015001XZ6 39.5m far=4w t2 roll</td>     
+ </tr>   </tbody> 
+ </table></body></html>
+END:VEVENT
+BEGIN:VEVENT
 UID:38575f82807dbc777a7de90c21d91dcd
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20261224T100000
 DTEND;TZID=Europe/Amsterdam:20261224T110000
 SUMMARY:FX to TRADE 2026-12-28
@@ -479,7 +479,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f282be85c550a6b694ea3a3bccc594
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270305T100000
 DTEND;TZID=Europe/Amsterdam:20270305T110000
 SUMMARY:FX to TRADE 2027-03-09
@@ -495,7 +495,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:9aae910b5cf06e0812a9fe060511451c
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270309T100000
 DTEND;TZID=Europe/Amsterdam:20270309T110000
 SUMMARY:FX to TRADE 2027-03-11
@@ -510,58 +510,8 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
  dy> </table></body></html>
 END:VEVENT
 BEGIN:VEVENT
-UID:99b8f71a754f12db0c3d156bec23f3f7
-DTSTAMP:20261216T063046
-DTSTART;TZID=Europe/Amsterdam:20261216T100000
-DTEND;TZID=Europe/Amsterdam:20261216T110000
-SUMMARY:SWAPTIONS EXPIRING 2026-12-16 (4)
-DESCRIPTION:Ticker: SLEJVDDD Corp  |  Strategy: RVOL_GAMRV_EU  |  Option: S
- hort Receiver  |  Strike: 3.087%  |  Underlying: /IRS 3.09 12/18/36  |  Cc
- y: EUR  |  Notional: -25\,000\,000\nTicker: SLJGK7JA Corp  |  Strategy: RV
- OL_GAMRV_EU  |  Option: Short Payer  |  Strike: 4.087%  |  Underlying: /IR
- S 4.09 12/18/36  |  Ccy: EUR  |  Notional: -25\,000\,000\nTicker: SP4L0K70
-  Corp  |  Strategy: RVOL_HEDGE  |  Option: Short  |  Strike: 95bp  |  Unde
- rlying: /ITRX 95 12/16/26 SF95  |  Ccy: EUR  |  Notional: -\nTicker: SP7H0
- IWH Corp  |  Strategy: RVOL_HEDGE  |  Option: Long  |  Strike: 75bp  |  Un
- derlying: /ITRX 75 12/16/26 SF75  |  Ccy: EUR  |  Notional: -
-X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
- ">   <thead>     <tr style="text-align: r
- ight;">       <th>Ticker</th> 
-       <th>Strategy</th>       <th>Option</th
- >       <th>Strike</th>    
-    <th>Underlying</th>       <th>Ccy</th>      
-  <th>Notional</th>      
-  <th>Expiry</th>     </tr>   </thead>   <tbody>   
-   <tr>       <td>SLEJ
- VDDD Corp</td>       <td>RVOL_GAMRV_EU</td>       <td
- >Short Receiver</t
- d>       <td>3.087%</td>       <td>/IRS 3.09 12/18/36</t
- d>       <td>EU
- R</td>       <td>-25,000,000</td>       <td>2026-12-16</td>
-      </tr>  
-    <tr>       <td>SLJGK7JA Corp</td>       <td>RVOL_GAMRV_EU</
- td>      
-  <td>Short Payer</td>       <td>4.087%</td>       <td>/IRS 4.09 1
- 2/18/3
- 6</td>       <td>EUR</td>       <td>-25,000,000</td>       <td>2026-
- 12-
- 16</td>     </tr>     <tr>       <td>SP4L0K70 Corp</td>       <td>RVOL_
- 
- HEDGE</td>       <td>Short</td>       <td>95bp</td>       <td>/ITRX 95 12/
- 
- 16/26 SF95</td>       <td>EUR</td>       <td>-</td>       <td>2026-12-1
- 6</
- td>     </tr>     <tr>       <td>SP7H0IWH Corp</td>       <td>RVOL_H
- EDGE</
- td>       <td>Long</td>       <td>75bp</td>       <td>/ITRX 75 12
- /16/26 SF
- 75</td>       <td>EUR</td>       <td>-</td>       <td>2026-12-
- 16</td>     
- </tr>   </tbody> </table></body></html>
-END:VEVENT
-BEGIN:VEVENT
 UID:97bc3ca2f88be77310c32ff3cdab359e
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270121T100000
 DTEND;TZID=Europe/Amsterdam:20270121T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-21 (2)
@@ -595,7 +545,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:bc48f9a0e146c95f362cc0edec233d53
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270129T100000
 DTEND;TZID=Europe/Amsterdam:20270129T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-01-29 (1)
@@ -621,7 +571,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:c5626eab9ba9f3a1db21cd256701606d
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270224T100000
 DTEND;TZID=Europe/Amsterdam:20270224T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-24 (2)
@@ -655,7 +605,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:fd50d7f2d7e0866734bae282b7616d61
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270226T100000
 DTEND;TZID=Europe/Amsterdam:20270226T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-02-26 (2)
@@ -689,7 +639,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:468f767abd9148a5fb30bc4e7a347819
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20270513T100000
 DTEND;TZID=Europe/Amsterdam:20270513T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-05-13 (1)
@@ -715,7 +665,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><table border="1" class="dataframe
 END:VEVENT
 BEGIN:VEVENT
 UID:3e2ce896ae2bf685cf9ef0088323dc6f
-DTSTAMP:20261216T063046
+DTSTAMP:20261217T063023
 DTSTART;TZID=Europe/Amsterdam:20271021T100000
 DTEND;TZID=Europe/Amsterdam:20271021T110000
 SUMMARY:SWAPTIONS EXPIRING 2027-10-21 (2)
